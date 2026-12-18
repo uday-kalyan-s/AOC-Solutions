@@ -43,3 +43,7 @@ changed. Python, Rust and Haskell work out of the box; for another language, add
 
 Push to GitHub, then go to **Settings → Pages** and set the source to **GitHub Actions**.
 Every push to `main` rebuilds the site. and deploys it
+
+## Future scope
+[ ] - Add automations for fetching data for testing too
+[ ] - Light theme
