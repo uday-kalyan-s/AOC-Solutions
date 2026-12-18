@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 300" width="100%" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Night forest with a lit cabin">
+  <!-- Nord flat forest banner. Palette: nord0-3 polar night, nord7-10 frost, nord12-14 aurora. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B4252"/>
+      <stop offset="1" stop-color="#2E3440"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#88C0D0" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#88C0D0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#EBCB8B" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#D08770" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#D08770" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Pine: base at (0,0), height 200, stepped silhouette like the reference. -->
+    <path id="pine" d="M0-200 L13-118 L7-118 L22-42 L14-42 L28 0 L-28 0 L-14-42 L-22-42 L-7-118 L-13-118Z"/>
+  </defs>
+
+  <rect width="1600" height="300" fill="url(#sky)"/>
+
+  <g fill="#D8DEE9">
+    <circle cx="892" cy="73" r="1" opacity="0.77"/>
+    <circle cx="847" cy="44" r="1" opacity="0.58"/>
+    <circle cx="105" cy="47" r="0.8" opacity="0.36"/>
+    <circle cx="338" cy="44" r="1" opacity="0.32"/>
+    <circle cx="45" cy="59" r="0.8" opacity="0.68"/>
+    <circle cx="43" cy="29" r="1.3" opacity="0.50"/>
+    <circle cx="736" cy="60" r="0.8" opacity="0.60"/>
+    <circle cx="874" cy="27" r="0.8" opacity="0.60"/>
+    <circle cx="186" cy="19" r="1" opacity="0.34"/>
+    <circle cx="938" cy="85" r="1" opacity="0.71"/>
+    <circle cx="924" cy="91" r="1" opacity="0.56"/>
+    <circle cx="851" cy="89" r="1" opacity="0.65"/>
+    <circle cx="1211" cy="64" r="1.3" opacity="0.75"/>
+    <circle cx="46" cy="40" r="1.3" opacity="0.72"/>
+    <circle cx="551" cy="62" r="1.3" opacity="0.46"/>
+    <circle cx="1367" cy="110" r="1" opacity="0.48"/>
+    <circle cx="892" cy="75" r="1" opacity="0.57"/>
+    <circle cx="902" cy="99" r="0.8" opacity="0.48"/>
+    <circle cx="1168" cy="71" r="1.3" opacity="0.57"/>
+    <circle cx="914" cy="58" r="1" opacity="0.71"/>
+    <circle cx="823" cy="37" r="0.8" opacity="0.55"/>
+    <circle cx="918" cy="77" r="0.8" opacity="0.40"/>
+    <circle cx="341" cy="71" r="1.3" opacity="0.78"/>
+    <circle cx="242" cy="59" r="0.8" opacity="0.59"/>
+    <circle cx="313" cy="20" r="0.8" opacity="0.73"/>
+    <circle cx="382" cy="38" r="1.3" opacity="0.75"/>
+    <circle cx="218" cy="71" r="1.3" opacity="0.48"/>
+    <circle cx="632" cy="97" r="1.3" opacity="0.68"/>
+    <circle cx="1267" cy="13" r="1.3" opacity="0.38"/>
+    <circle cx="1070" cy="38" r="1.3" opacity="0.70"/>
+    <circle cx="1081" cy="67" r="0.8" opacity="0.30"/>
+    <circle cx="1208" cy="81" r="1.3" opacity="0.48"/>
+    <circle cx="828" cy="39" r="0.8" opacity="0.79"/>
+    <circle cx="239" cy="82" r="1" opacity="0.61"/>
+    <circle cx="992" cy="49" r="1" opacity="0.36"/>
+    <circle cx="1006" cy="31" r="1.3" opacity="0.38"/>
+    <circle cx="1379" cy="40" r="1.3" opacity="0.37"/>
+    <circle cx="1042" cy="78" r="1.3" opacity="0.34"/>
+    <circle cx="293" cy="42" r="1.3" opacity="0.33"/>
+    <circle cx="1322" cy="103" r="0.8" opacity="0.70"/>
+  </g>
+  <!-- far pines -->
+  <g fill="#353C4A">
+    <use href="#pine" xlink:href="#pine" transform="translate(4 284) scale(1.00 0.89)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(65 284) scale(1.06 1.06)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(104 284) scale(0.88 1.00)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(130 284) scale(0.95 0.90)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(179 284) scale(1.22 1.22)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(226 284) scale(1.05 1.18)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(288 284) scale(1.27 1.13)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(336 284) scale(0.83 0.90)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(379 284) scale(0.90 0.90)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(421 284) scale(1.22 1.14)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(482 284) scale(0.90 0.97)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(520 284) scale(0.73 0.85)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(571 284) scale(1.07 1.14)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(600 284) scale(0.92 1.02)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(650 284) scale(1.28 1.14)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(711 284) scale(1.10 1.07)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(758 284) scale(1.22 1.11)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(806 284) scale(1.00 0.91)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(841 284) scale(1.00 0.96)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(904 284) scale(1.19 1.20)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(951 284) scale(0.85 0.92)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1007 284) scale(1.03 1.17)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1039 284) scale(1.07 1.14)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1084 284) scale(0.84 0.90)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1137 284) scale(0.83 0.96)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1185 284) scale(1.20 1.18)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1207 284) scale(1.04 1.00)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1277 284) scale(0.81 0.94)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1313 284) scale(1.07 1.21)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1383 284) scale(1.12 1.20)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1408 284) scale(0.95 0.85)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1476 284) scale(0.82 0.90)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1521 284) scale(1.12 1.20)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1564 284) scale(1.23 1.18)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1584 284) scale(0.79 0.90)"/>
+  </g>
+  <polygon points="770,254 830,254 910,50 690,50" fill="url(#beam)"/>
+  <!-- mid pines -->
+  <g fill="#3E4758">
+    <use href="#pine" xlink:href="#pine" transform="translate(-14 284) scale(0.68 0.73)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(53 284) scale(0.83 0.93)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(134 284) scale(0.78 0.81)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(218 284) scale(0.60 0.66)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(307 284) scale(0.62 0.70)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(367 284) scale(0.77 0.72)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(422 284) scale(0.88 0.94)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(511 284) scale(0.90 0.88)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(570 284) scale(0.83 0.84)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(661 284) scale(0.90 0.79)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(729 284) scale(0.84 0.87)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(938 284) scale(0.92 0.94)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1024 284) scale(0.89 0.94)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1076 284) scale(1.07 0.97)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1167 284) scale(0.89 0.87)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1233 284) scale(0.59 0.69)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1299 284) scale(0.57 0.65)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1375 284) scale(0.90 0.95)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1457 284) scale(0.98 0.91)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1532 284) scale(0.89 0.94)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1592 284) scale(0.97 0.99)"/>
+  </g>
+  <!-- pines beside the cabin -->
+  <g fill="#434C5E">
+    <use href="#pine" xlink:href="#pine" transform="translate(680 284) scale(0.90 1.0)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(915 284) scale(1.03 1.15)"/>
+  </g>
+  <!-- near pines -->
+  <g fill="#4C566A">
+    <use href="#pine" xlink:href="#pine" transform="translate(16 284) scale(0.76 0.68)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(194 284) scale(0.53 0.51)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(365 284) scale(0.54 0.48)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(522 284) scale(0.64 0.63)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1068 284) scale(0.47 0.46)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1245 284) scale(0.70 0.67)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1438 284) scale(0.50 0.48)"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(1605 284) scale(0.46 0.50)"/>
+  </g>
+  <!-- bare trunks -->
+  <g stroke="#D08770" stroke-opacity=".55" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M730 284V174 M730 204 l-14-16 M730 229 l12-14"/>
+    <path d="M975 284V214 M975 244 l-14-16 M975 269 l12-14"/>
+    <path d="M380 284V164 M380 194 l-14-16 M380 219 l12-14"/>
+    <path d="M1215 284V154 M1215 184 l-14-16 M1215 209 l12-14"/>
+  </g>
+  <ellipse cx="800" cy="284" rx="170" ry="60" fill="url(#glow)"/>
+  <rect y="284" width="1600" height="16" fill="#242933"/>
+  <path d="M764 284h72l14 8h-100z" fill="#EBCB8B" opacity=".55"/>
+  <!-- cabin -->
+  <g transform="translate(800 284)">
+    <rect x="44" y="-74" width="9" height="20" fill="#4C566A"/>
+    <rect x="-40" y="-46" width="80" height="46" fill="#3B4252"/>
+    <polygon points="-52,-44 0,-82 52,-44 44,-44 0,-74 -44,-44" fill="#4C566A"/>
+    <polygon points="-44,-44 0,-74 44,-44" fill="#434C5E"/>
+    <rect x="-26" y="-34" width="18" height="18" fill="#EBCB8B"/>
+    <rect x="-26" y="-34" width="8" height="8" fill="#D08770" opacity=".5"/>
+    <rect x="12" y="-34" width="12" height="34" fill="#D08770" opacity=".85"/>
+    <circle cx="21" cy="-16" r="1.5" fill="#2E3440"/>
+  </g>
+  <!-- drifting leaves -->
+  <g>
+    <ellipse cx="181" cy="173" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.46" transform="rotate(36 181 173)"/>
+    <ellipse cx="749" cy="236" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.43" transform="rotate(53 749 236)"/>
+    <ellipse cx="726" cy="116" rx="3.2" ry="1.4" fill="#A3BE8C" opacity="0.40" transform="rotate(-21 726 116)"/>
+    <ellipse cx="712" cy="133" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.52" transform="rotate(3 712 133)"/>
+    <ellipse cx="487" cy="130" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.47" transform="rotate(-13 487 130)"/>
+    <ellipse cx="593" cy="153" rx="3.2" ry="1.4" fill="#A3BE8C" opacity="0.59" transform="rotate(13 593 153)"/>
+    <ellipse cx="1326" cy="149" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.46" transform="rotate(27 1326 149)"/>
+    <ellipse cx="1139" cy="147" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.68" transform="rotate(41 1139 147)"/>
+    <ellipse cx="1209" cy="218" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.37" transform="rotate(-26 1209 218)"/>
+    <ellipse cx="528" cy="255" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.67" transform="rotate(-33 528 255)"/>
+    <ellipse cx="541" cy="115" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.46" transform="rotate(-22 541 115)"/>
+    <ellipse cx="1595" cy="246" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.49" transform="rotate(-46 1595 246)"/>
+    <ellipse cx="878" cy="192" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.54" transform="rotate(-6 878 192)"/>
+    <ellipse cx="192" cy="124" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.62" transform="rotate(6 192 124)"/>
+    <ellipse cx="289" cy="217" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.57" transform="rotate(-14 289 217)"/>
+    <ellipse cx="477" cy="139" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.44" transform="rotate(-16 477 139)"/>
+    <ellipse cx="781" cy="173" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.58" transform="rotate(27 781 173)"/>
+    <ellipse cx="762" cy="117" rx="3.2" ry="1.4" fill="#A3BE8C" opacity="0.48" transform="rotate(60 762 117)"/>
+    <ellipse cx="934" cy="214" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.59" transform="rotate(-4 934 214)"/>
+    <ellipse cx="54" cy="188" rx="3.2" ry="1.4" fill="#A3BE8C" opacity="0.43" transform="rotate(-55 54 188)"/>
+    <ellipse cx="569" cy="111" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.53" transform="rotate(35 569 111)"/>
+    <ellipse cx="728" cy="214" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.39" transform="rotate(49 728 214)"/>
+    <ellipse cx="851" cy="163" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.54" transform="rotate(41 851 163)"/>
+    <ellipse cx="1205" cy="166" rx="3.2" ry="1.4" fill="#8FBCBB" opacity="0.64" transform="rotate(-43 1205 166)"/>
+    <ellipse cx="655" cy="151" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.51" transform="rotate(9 655 151)"/>
+    <ellipse cx="901" cy="182" rx="3.2" ry="1.4" fill="#88C0D0" opacity="0.51" transform="rotate(8 901 182)"/>
+  </g>
+  <!-- bird, bear, eyes in the dark -->
+  <path d="M560 44 q8-6 14 0 q6-8 14-2 q-8 0-14 6 q-6-6-14-4z" fill="#2E3440"/>
+  <path d="M300 284 v-14 q0-14 16-16 q14-6 28 0 q8-6 14 0 l6 6 q4 4-2 6 l-6 2 v16 h-6 v-10 h-26 v10 h-6 v-10 h-6 v10z" fill="#2E3440"/>
+  <circle cx="359" cy="264" r="1.3" fill="#D08770"/>
+  <g fill="#EBCB8B" opacity=".8"><circle cx="1180" cy="220" r="2"/><circle cx="1190" cy="220" r="2"/></g>
+</svg>

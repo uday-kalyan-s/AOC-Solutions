@@ -1,2 +1,11 @@
-data
-Solutions
+# TOS prohibits sharing puzzle inputs
+data/
+
+# follows python and haskell output ignores. do the same for any other langs you use
+# Python
+__pycache__/
+*.pyc
+
+# Haskell build output
+*.hi
+*.o
