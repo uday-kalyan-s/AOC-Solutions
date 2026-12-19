@@ -71,24 +71,41 @@ export function solved(year: number, language: string, day: number, part: Part):
 	);
 }
 
+// Timings from update-results.py: Results/<year>/<language>-performance.csv (day,part,seconds).
+// Read at build time; a missing file just means no timings for that year/language.
+const perfFiles = import.meta.glob<string>('../../../Results/*/*-performance.csv', {
+	query: '?raw',
+	import: 'default',
+	eager: true
+});
+
+// "year/language/day/part" -> seconds
+const timings = new Map<string, number>();
+for (const [path, csv] of Object.entries(perfFiles)) {
+	const m = path.match(/Results\/(\d+)\/(.+)-performance\.csv$/);
+	if (!m) continue;
+	const [, year, language] = m;
+	for (const line of csv.trim().split(/\r?\n/).slice(1)) {
+		const [day, part, seconds] = line.split(',').map(Number);
+		if (Number.isFinite(seconds)) timings.set(`${year}/${language}/${day}/${part}`, seconds);
+	}
+}
+
+function formatSeconds(seconds: number): string {
+	const [value, unit] =
+		seconds >= 1 ? [seconds, 's'] : seconds >= 1e-3 ? [seconds * 1e3, 'ms'] : [seconds * 1e6, 'µs'];
+	const digits = value < 10 ? 2 : value < 100 ? 1 : 0;
+	return `${value.toFixed(digits)}${unit}`;
+}
+
 /**
- * Run time of one part, e.g. "4.27ms", "38.1µs", "412µs"; null if that part isn't solved.
- * PLACEHOLDER: a stable pseudo-random value per year/language/day/part (mostly µs and ms,
- * rarely seconds), until real numbers come from Results/<year>/<language>-performance.csv.
- * It must not use Math.random(), or the server and browser would render different values.
+ * Run time of one part from Results/, e.g. "4.27ms", "38.1µs", "412µs".
+ * "✓" if the part is solved but has no timing yet; null if it isn't solved.
  */
 export function runTime(year: number, language: string, day: number, part: Part): string | null {
 	if (!solved(year, language, day, part)) return null;
-	let h = 2166136261;
-	for (const c of `${year}/${language}/${day}/${part}`) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
-	h = Math.imul(h ^ (h >>> 16), 0x85ebca6b);
-	h = Math.imul(h ^ (h >>> 13), 0xc2b2ae35);
-	h ^= h >>> 16;
-	const r = (h >>> 0) / 2 ** 32; // 0..1
-	const micros = 10 ** (r * 6.3); // ~1µs .. ~2s on a log scale
-	const [value, unit] = micros < 1000 ? [micros, 'µs'] : micros < 1e6 ? [micros / 1e3, 'ms'] : [micros / 1e6, 's'];
-	const digits = value < 10 ? 2 : value < 100 ? 1 : 0;
-	return `${value.toFixed(digits)}${unit}`;
+	const seconds = timings.get(`${year}/${language}/${day}/${part}`);
+	return seconds === undefined ? '✓' : formatSeconds(seconds);
 }
 
 /** gold: both parts (or a single soln.* file); silver: one part; none: nothing. */
